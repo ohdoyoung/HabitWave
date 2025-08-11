@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "954821067212",
+    "project_id": "habitwave-c53e6",
+    "storage_bucket": "habitwave-c53e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954821067212:android:04d5f49168d0d1ac2d5d69",
+        "android_client_info": {
+          "package_name": "com.example.ohdoyoung"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9b32gOPlMhAKjCR6ZfetBJlArub84zx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954821067212:android:f600bb4fef30da852d5d69",
+        "android_client_info": {
+          "package_name": "com.habitwave.app.habitwave"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9b32gOPlMhAKjCR6ZfetBJlArub84zx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
